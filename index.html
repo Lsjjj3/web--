@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой персональный сайт</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <h1>Мой персональный сайт</h1>
+            </div>
+            <nav>
+                <ul id="main-menu">
+                    <li><a href="#home" class="menu-link">Главная</a></li>
+                    <li><a href="#resume" class="menu-link">Резюме</a></li>
+                    <li><a href="#hobbies" class="menu-link">Хобби</a></li>
+                    <li><a href="#gallery" class="menu-link">Фотогалерея</a></li>
+                    <li><a href="#contact-form" class="menu-link">Обращения</a></li>
+                    <li><a href="#contacts" class="menu-link">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="home" class="page-content fade-in">
+            <h2>Добро пожаловать на мой сайт!</h2>
+            <p>Привет! Меня зовут Илья, и это мой персональный сайт. Здесь вы найдете информацию о моих профессиональных навыках, увлечениях и сможете связаться со мной.</p>
+            
+            <div id="news-container" style="margin-top: 30px;">
+                <h3>Последние новости</h3>
+                <div id="news-list">
+                </div>
+            </div>
+        </section>
+
+        <section id="resume" class="page-content" style="display: none;">
+            <h2>Мое резюме</h2>
+            <p>Я студент группы ИСТ-32. Специализируюсь на создании веб-приложений с использованием HTML, CSS, JavaScript.</p>
+            
+            <div class="skills-list">
+                <div class="skill-category">
+                    <h3>Языки программирования</h3>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Инструменты</h3>
+                    <ul>
+                        <li>GitHub</li>
+                        <li>Visual Studio Code</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="hobbies" class="page-content" style="display: none;">
+            <h2>Мои увлечения</h2>
+            <p>В свободное время я хочу отвлечься от всего. И не думать о работе и учебе. И в этом помогают мои хобби.</p>
+            
+            <div class="hobby-grid">
+                <div class="hobby-card">
+                    <div class="hobby-icon">🎮</div>
+                    <div class="hobby-content">
+                        <h3>Видео игры</h3>
+                        <p>Я увлекаюсь видео играми еще с детсва. Они помогоют мне расслабиться.</p>
+                    </div>
+                </div>
+                <div class="hobby-card">
+                    <div class="hobby-icon">🎬</div>
+                    <div class="hobby-content">
+                        <h3>Просмотр аниме и фильмов</h3>
+                        <p>Я просто обожаю смотреть фильмы и аниме.</p>
+                    </div>
+                </div>
+                <div class="hobby-card">
+                    <div class="hobby-icon">📚</div>
+                    <div class="hobby-content">
+                        <h3>Чтение манги</h3>
+                        <p>Люблю временами почитать мангу. Любимого жанра у меня нет, ведь в каждом жанре можно найти что-нибудь интересное.</p>
+                    </div>
+                </div>
+                <div class="hobby-card">
+                    <div class="hobby-icon">🎵</div>
+                    <div class="hobby-content">
+                        <h3>Музыка</h3>
+                        <p>Слушаю музыку. Она помогает расслабиться или скоротать время по пути куда-нибудь.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="page-content" style="display: none;">
+            <h2>Моя галерея</h2>
+            <p>Здесь вы можете посмотреть некоторые из моих фотографий.</p>
+            
+            <div class="slideshow-container">
+                <div class="mySlides fade">
+                    <img src="images/me.jpg" alt="Фото украли" width="350px" height="700px">
+                </div>
+                <div class="mySlides fade">
+                    <img src="images/me1.jpg" alt="Фото украли" width="350px" height="700px">
+                </div>
+                <div class="mySlides fade">
+                    <img src="images/me2.jpg" alt="Фото украли" width="350px" height="700px">
+                </div>
+                <div class="mySlides fade">
+                    <img src="images/cat.jpg" alt="Фото украли" width="350px" height="700px">
+                </div>
+                <div class="mySlides fade">
+                    <img src="images/cat1.jpg" alt="Фото украли" width="350px" height="700px">
+                </div>
+                
+                <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                <a class="next" onclick="plusSlides(1)">&#10095;</a>
+            </div>
+            
+            <div class="dot-container">
+                <span class="dot" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+                <span class="dot" onclick="currentSlide(4)"></span>
+                <span class="dot" onclick="currentSlide(5)"></span>
+            </div>
+        </section>
+
+        <section id="contact-form" class="page-content" style="display: none;">
+            <h2>Обращения ко мне</h2>
+            <p>Если у вас есть вопросы или предложения, пожалуйста, оставьте сообщение ниже.</p>
+            
+            <form class="contact-form" id="message-form">
+                <div class="form-group">
+                    <label for="name">Ваше имя:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Ваш email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Сообщение:</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+                <button type="submit">Отправить сообщение</button>
+            </form>
+            
+            <div id="form-message" style="margin-top: 20px;"></div>
+        </section>
+
+        <section id="contacts" class="page-content" style="display: none;">
+            <h2>Мои контакты</h2>
+            <p>Вы можете связаться со мной любым удобным для вас способом.</p>
+            
+            <div class="contact-info">
+                <div class="contact-card">
+                    <div>📧</div>
+                    <h3>Email</h3>
+                    <p>ilyahodyrevlsjjj@mail.ru</p>
+                </div>
+                <div class="contact-card">
+                    <div>📱</div>
+                    <h3>Телефон</h3>
+                    <p>+7 (958) 398 70 50</p>
+                </div>
+                <div class="contact-card">
+                    <div>📱</div>
+                    <h3>Телеграм</h3>
+                    <p>@Lsjjj3</p>
+                </div>
+                <div class="contact-card">
+                    <div>💼</div>
+                    <h3>GitHub</h3>
+                    <p>https://github.com/Lsjjj3</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 Мой персональный сайт.</p>
+            <p>Email: ilyahodyrevlsjjj@mail.ru | Телефон: +7 (958) 398 70-50</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
